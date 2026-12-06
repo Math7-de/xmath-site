@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XMath — подготовка к Milliy sertifikat по математике</title>
+<meta name="description" content="XMath — подготовка к Milliy sertifikat по математике по системе Коракульской школы: дисциплина, серьёзная математика, учебники школы.">
+<meta property="og:title" content="XMath — подготовка к Milliy sertifikat по математике">
+<meta property="og:description" content="Учим по системе Коракульской школы: дисциплина, серьёзная математика и учебники школы.">
+<meta property="og:image" content="https://xmath.uz/og.png">
+<meta property="og:url" content="https://xmath.uz/">
+<meta name="theme-color" content="#023270">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#023270;--deep:#011F49;--ink:#0D1B33;--paper:#F4F6FA;--line:#D5DDEA;--mist:#9FB3D6;--soft:#5B6B85}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.light a:focus-visible,.light .btn:focus-visible{outline-color:var(--navy)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+
+/* header */
+header{background:var(--navy);color:#fff}
+.nav{display:flex;align-items:center;gap:32px;height:84px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:40px;width:auto}
+.brand span{font-weight:600;font-size:22px;letter-spacing:.22em}
+.nav nav{display:flex;gap:28px;margin-left:auto;font-size:15px;font-weight:500}
+.nav nav a{text-decoration:none;opacity:.85}.nav nav a:hover{opacity:1}
+.staff{font-size:14px;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:9px 16px;border-radius:6px}
+.staff:hover{background:rgba(255,255,255,.08)}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:110px;position:relative}
+.hero h1{font-weight:700;font-size:clamp(38px,5vw,66px);line-height:1.06;letter-spacing:-.02em;margin:0 0 28px}
+.hero .lead{font-family:"PT Serif",Georgia,serif;font-size:21px;line-height:1.65;color:#D9E2F2;max-width:30em;margin:0 0 40px}
+.btn{display:inline-block;font-weight:700;font-size:16px;padding:17px 28px;border-radius:6px;text-decoration:none;margin:0 12px 12px 0}
+.btn-main{background:#fff;color:var(--navy)}
+.btn-main:hover{background:#E8EEF8}
+.btn-line{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+
+/* grade ladder — the one memorable element */
+.ladder{justify-self:end;width:100%;max-width:400px}
+.ladder ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column-reverse;gap:10px}
+.ladder li{display:flex;align-items:center;gap:18px;opacity:0;transform:translateX(18px);animation:rise .5s ease-out forwards}
+.ladder li:nth-child(1){animation-delay:.15s}.ladder li:nth-child(2){animation-delay:.3s}.ladder li:nth-child(3){animation-delay:.45s}
+.ladder li:nth-child(4){animation-delay:.6s}.ladder li:nth-child(5){animation-delay:.75s}.ladder li:nth-child(6){animation-delay:1s}
+.ladder .g{width:72px;font-weight:700;font-size:22px;color:var(--mist)}
+.ladder .bar{height:10px;border-radius:5px;background:rgba(255,255,255,.14)}
+.ladder li.top .g{font-size:96px;line-height:1;color:#fff;width:auto;letter-spacing:-.04em}
+.ladder li.top{gap:0;flex-direction:column;align-items:flex-start;margin-bottom:8px}
+.ladder li.top small{font-size:15px;color:#D9E2F2;font-weight:500;margin-top:6px}
+@keyframes rise{to{opacity:1;transform:none}}
+.mark-bg{position:absolute;right:-120px;bottom:-160px;width:620px;opacity:.06;pointer-events:none}
+
+/* method */
+.light{background:#fff}
+section{padding:110px 0}
+h2{font-weight:700;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-.015em;margin:0 0 18px}
+.intro{font-family:"PT Serif",Georgia,serif;font-size:20px;color:var(--soft);max-width:36em;margin:0 0 64px;line-height:1.7}
+.method .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px}
+.quote{border-left:3px solid var(--navy);padding:6px 0 6px 26px;font-family:"PT Serif",Georgia,serif;font-style:italic;font-size:24px;line-height:1.5;color:var(--navy)}
+.pillars{display:grid;gap:0}
+.pillar{padding:30px 0;border-top:1px solid var(--line)}
+.pillar:last-child{border-bottom:1px solid var(--line)}
+.pillar h3{margin:0 0 8px;font-size:21px;font-weight:700;color:var(--navy)}
+.pillar p{margin:0;color:var(--soft)}
+
+/* path */
+.path{background:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;position:relative}
+.step{padding:0 28px 0 0;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:19px;margin-bottom:26px;position:relative;z-index:1}
+.step::after{content:"";position:absolute;top:26px;left:52px;right:0;height:1px;background:var(--line)}
+.step:last-child::after{display:none}
+.step h3{margin:0 0 8px;font-size:19px}
+.step p{margin:0;color:var(--soft);font-size:16px}
+
+/* contacts */
+.contact .wrap{display:block}
+.signup{background:var(--navy);color:#fff;border-radius:10px;padding:48px;position:relative;overflow:hidden;overflow:clip}
+.signup h2{color:#fff}
+.signup p{color:#D9E2F2;font-family:"PT Serif",Georgia,serif;font-size:19px;margin:0;max-width:34em}
+.signup .note{display:inline-block;font-size:14px;font-weight:600;color:var(--mist);margin-bottom:18px}
+.signup img{position:absolute;right:-40px;bottom:-50px;width:240px;opacity:.08}
+
+footer{background:var(--deep);color:var(--mist);font-size:14px;padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+footer img{height:26px;opacity:.9}
+
+@media (max-width:920px){
+ .hero .wrap,.method .wrap{grid-template-columns:1fr}
+ .ladder{justify-self:start}
+ .steps{grid-template-columns:1fr 1fr;row-gap:44px}.step::after{display:none}
+ .nav nav{display:none}.nav{gap:16px}.staff{margin-left:auto}
+ section{padding:80px 0}.signup{padding:34px}
+}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.brand span{display:none}.staff{padding:8px 12px}}
+@media (prefers-reduced-motion:reduce){.ladder li{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#"><img src="mark.png" alt=""><span>XMATH</span></a>
+ <nav><a href="#method">Метод</a><a href="#path">Как проходит подготовка</a><a href="#contact">Запись</a></nav>
+ <a class="staff" href="https://app.xmath.uz">Вход для сотрудников</a>
+</div></header>
+
+<main>
+<section class="hero">
+ <img class="mark-bg" src="mark.png" alt="">
+ <div class="wrap">
+  <div>
+   <h1>Подготовка к Milliy sertifikat по математике</h1>
+   <p class="lead">Учим по системе Коракульской школы: строгая дисциплина, серьёзная математика и учебники, проверенные поколениями выпускников.</p>
+   <a class="btn btn-main" href="#contact">Записаться на пробный урок</a><a class="btn btn-line" href="#path">Как проходит подготовка</a>
+  </div>
+  <div class="ladder" aria-label="Уровни Milliy sertifikat: от C до A+">
+   <ol>
+    <li><span class="g">C</span><span class="bar" style="width:22%"></span></li>
+    <li><span class="g">C+</span><span class="bar" style="width:36%"></span></li>
+    <li><span class="g">B</span><span class="bar" style="width:50%"></span></li>
+    <li><span class="g">B+</span><span class="bar" style="width:64%"></span></li>
+    <li><span class="g">A</span><span class="bar" style="width:80%"></span></li>
+    <li class="top"><span class="g">A+</span><small>высший уровень сертификата — наша цель</small></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="method light" id="method"><div class="wrap">
+ <div>
+  <h2>Коракульская школа математики</h2>
+  <p class="intro" style="margin-bottom:40px">Школа из Бухарской области, где математику всегда ценили особенно. Мы переняли её подход и её учебники.</p>
+  <p class="quote">Математика не терпит спешки. Сначала дисциплина и понимание — потом скорость и результат.</p>
+ </div>
+ <div class="pillars">
+  <div class="pillar"><h3>Дисциплина</h3><p>Регулярные занятия, домашние задания каждый урок и контроль посещаемости. Родители видят всё онлайн.</p></div>
+  <div class="pillar"><h3>Учебники школы</h3><p>Задачи от простых к сложным, по программе, которая годами готовит к экзаменам.</p></div>
+  <div class="pillar"><h3>Тема сдана — идём дальше</h3><p>Каждую тему ученик сдаёт преподавателю. Пробелов, которые всплывут на экзамене, не остаётся.</p></div>
+  <div class="pillar"><h3>Формат сертификата</h3><p>Пробные тесты в формате Milliy sertifikat, разбор каждой ошибки.</p></div>
+ </div>
+</div></section>
+
+<section class="path" id="path"><div class="wrap">
+ <h2>Как проходит подготовка</h2>
+ <p class="intro">От первого урока до сертификата — понятный путь.</p>
+ <div class="steps">
+  <div class="step"><h3>Диагностика</h3><p>Бесплатный пробный урок и тест: определяем уровень.</p></div>
+  <div class="step"><h3>Группа по уровню</h3><p>Небольшая группа или индивидуальные занятия.</p></div>
+  <div class="step"><h3>Программа школы</h3><p>Темы по учебникам Коракульской школы, каждая сдаётся.</p></div>
+  <div class="step"><h3>Экзамен</h3><p>Пробные тесты в формате сертификата и выход на экзамен.</p></div>
+ </div>
+</div></section>
+
+<section class="contact light" id="contact"><div class="wrap">
+ <div class="signup">
+  <img src="mark.png" alt="">
+  <h2>Запись на пробный урок</h2>
+  <p>Онлайн-запись и контакты появятся на этой странице совсем скоро. На пробном уроке определим уровень и подберём группу.</p>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><img src="logo-full.png" alt="XMath"><span>© 2026 XMath</span><a href="https://app.xmath.uz">Вход для сотрудников</a></div></footer>
+</body>
+</html>
